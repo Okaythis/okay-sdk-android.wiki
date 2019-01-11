@@ -67,4 +67,4 @@ PSA.startAuthorization(with: PSATheme?, sessionId:NSNumber?) { isCancelled, stat
 }
 ```
 
-**[PSATheme](https://github.com/protectoriasdk/protectoria_sdk/wiki/PSATheme)** describes colors and fonts on authorization screen.
+**[PSATheme](https://github.com/Okaythis/protectoria_sdk/wiki/PSATheme)** describes colors and fonts on authorization screen.
