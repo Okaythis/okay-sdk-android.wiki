@@ -3,6 +3,8 @@
 1. Open the project’s General Tab.
 2. Add PSA and PSACommon frameworks to embedded binaries section.
 
+[zip with frameworks](https://github.com/Okaythis/okay_sdk/blob/master/ios.zip)
+
 # Usage
 ## Note
 SDK working only on a real device.
