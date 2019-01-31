@@ -52,7 +52,7 @@ if (requestCode == PsaConstants.ACTIVITY_REQUEST_CODE_PSA_ENROLL
 *  String appPns - Firebase instanceId
 *  String pubPss - Should be the same on both app and server.
 *  String installationId - Should be the same on both app and server.
-*  PageTheme _pageTheme_ - Can be used for the Authorization UI customization [Documentation](https://github.com/Okaythis/protectoria_sdk/wiki/PSATheme)
+*  PageTheme _pageTheme_ - Can be used for the Authorization UI customization [Documentation](https://github.com/Okaythis/protectoria_sdk/wiki/PSATheme) (pass null if you don't need UI customization)
 *  PsaType psaType - Use PsaType.OKAY
 
 **pubPss** and **installationId** - You can request this parameters from the Protectoria Secure Server administrator.
@@ -111,5 +111,5 @@ In which you will receive results only from **LocalBroadcastReceiver**.
 When you create **SpaAuthorizationData** you should provide:
 * Long _sessionId_ - From the push notification.
 * String _appPNS_ - Firebase instanceID
-* PageTheme _pageTheme_ - Can be used for the Authorization UI customization [Documentation](https://github.com/Okaythis/protectoria_sdk/wiki/PSATheme)
+* PageTheme _pageTheme_ - Can be used for the Authorization UI customization [Documentation](https://github.com/Okaythis/protectoria_sdk/wiki/PSATheme)(pass null if you don't need UI customization)
 * PsaType _psaType_ - Use PsaType.OKAY
