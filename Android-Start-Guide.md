@@ -52,6 +52,7 @@ if (requestCode == PsaConstants.ACTIVITY_REQUEST_CODE_PSA_ENROLL
 *  String appPns - Firebase instanceId
 *  String pubPss - Should be the same on both app and server.
 *  String installationId - Should be the same on both app and server.
+*  PageTheme _pageTheme_ - Can be used for the Authorization UI customization [Documentation](https://github.com/Okaythis/protectoria_sdk/wiki/PSATheme)
 *  PsaType psaType - Use PsaType.OKAY
 
 **pubPss** and **installationId** - You can request this parameters from the Protectoria Secure Server administrator.
