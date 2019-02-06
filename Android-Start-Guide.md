@@ -55,7 +55,7 @@ if (requestCode == PsaConstants.ACTIVITY_REQUEST_CODE_PSA_ENROLL
 *  PageTheme _pageTheme_ - Can be used for the Authorization UI customization [Documentation](https://github.com/Okaythis/protectoria_sdk/wiki/PSATheme) (pass null if you don't need UI customization)
 *  PsaType psaType - Use PsaType.OKAY
 
-**pubPss** and **installationId** - You can request this parameters from the Protectoria Secure Server administrator.
+**pubPss** and **installationId** - You can take [there](https://github.com/Okaythis/okay-example/wiki/Mobile-Client-Settings)
 
 ## Push Notification Parsing
 From **FCM** you can receive push notification as a **RemoteMessage** object. 
