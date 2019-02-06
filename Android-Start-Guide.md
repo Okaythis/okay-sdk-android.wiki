@@ -1,6 +1,6 @@
 ## Connect SDK to Your Project
 
-Add SDK [psa.aar](https://github.com/Okaythis/okay_sdk/blob/master/PSA.aar) file to the **libs** folder of your app module.
+Add SDK [psa.aar](https://github.com/Okaythis/okay-sdk-android/blob/master/psa.aar) file to the **libs** folder of your app module.
 
 In your app module **build.gradle** in dependencies section add: 
 ```java
