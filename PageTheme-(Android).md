@@ -1,5 +1,8 @@
 # PageTheme
-PageTheme is a class that describes style of authorization screens.
+PageTheme is a class that describes style of authorization screens. If you want customize authorithation screen provided by Okay SDK - you should create PageTheme object, configure it fields. And use this object, as field of  **SpaAuthorizationData**, when you are calling:
+```java
+PsaManager.startAuthorizationActivity(Activity activity, SpaAuthorizationData authorizationData)
+```
 ### Android
 ```java
 public class PageTheme implements Parcelable {
@@ -54,7 +57,7 @@ public class PageTheme implements Parcelable {
 }
 ```
 
-To change authorization screens style, you can use dictionary with next keys:
+Explanation of fields:
 
 ![](https://github.com/protectoriasdk/protectoria_sdk/blob/master/Screenshot%202019-01-09%20at%2012.45.14.png)
 
