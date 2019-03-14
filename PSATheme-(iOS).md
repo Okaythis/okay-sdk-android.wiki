@@ -1,4 +1,4 @@
-# PSATheme (iOS)
+# PSATheme
 PSATheme is a class that describes style of authorization screens.
 
 ```objective-c
