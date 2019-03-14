@@ -1,5 +1,6 @@
 # PSATheme
 PSATheme is a class that describes style of authorization screens.
+### iOS:
 
 ```objective-c
 @interface PSATheme : NSObject <NSCoding>
@@ -14,6 +15,10 @@ PSATheme is a class that describes style of authorization screens.
 - (UIColor *)getColorForKey:(nullable NSString *)key;
 
 @end
+```
+### Android
+```java
+
 ```
 
 To change authorization screens style, you can set dictionary with next keys:
