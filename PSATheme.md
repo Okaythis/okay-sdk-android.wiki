@@ -1,6 +1,5 @@
-# PSATheme
+# PSATheme (iOS)
 PSATheme is a class that describes style of authorization screens.
-### iOS:
 
 ```objective-c
 @interface PSATheme : NSObject <NSCoding>
@@ -16,11 +15,6 @@ PSATheme is a class that describes style of authorization screens.
 
 @end
 ```
-### Android
-```java
-
-```
-
 To change authorization screens style, you can set dictionary with next keys:
 
 ![](https://github.com/protectoriasdk/protectoria_sdk/blob/master/Screenshot%202019-01-09%20at%2012.45.14.png)
