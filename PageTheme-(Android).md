@@ -1,5 +1,5 @@
 # PageTheme
-PageTheme is a class (provided by SDK) that describes style of authorization screens. If you want customize authorithation screen provided by Okay SDK - you should create PageTheme object, configure it fields. And use this object, as field of  **SpaAuthorizationData**, when you are calling:
+PageTheme is a class (provided by Okay SDK) that describes style of authorization screens. If you want customize authorithation screen provided by Okay SDK - you should create PageTheme object, configure it fields. And use this object, as field of  **SpaAuthorizationData**, when you are calling:
 ```java
 PsaManager.startAuthorizationActivity(Activity activity, SpaAuthorizationData authorizationData)
 ```
