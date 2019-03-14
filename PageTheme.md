@@ -51,9 +51,10 @@ public class PageTheme implements Parcelable {
     private static final String PIN_REMOVE_BUTTON_TEXT_COLOR = "pinRemoveButtonTextColor";
     private static final String PIN_REMOVE_BUTTON_BACKGROUND_COLOR = "pinRemoveButtonBackgroundColor";
 // getters and setters
+}
 ```
 
-To change authorization screens style, you can set dictionary with next keys:
+To change authorization screens style, you can use dictionary with next keys:
 
 ![](https://github.com/protectoriasdk/protectoria_sdk/blob/master/Screenshot%202019-01-09%20at%2012.45.14.png)
 
