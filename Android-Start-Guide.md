@@ -1,10 +1,16 @@
 ## Connect SDK to Your Project
 
-Add SDK [psa.aar](https://github.com/Okaythis/okay-sdk-android/blob/master/psa.aar) file to the **libs** folder of your app module.
 
-In your app module **build.gradle** in dependencies section add: 
-```java
-implementation fileTree(dir: 'libs', include: ['*.aar'])
+In your app module **build.gradle** add this: 
+```groovy
+repositories {
+    maven {
+        url 'https://dl.bintray.com/okaythis/maven'
+    }
+}
+dependencies {
+    implementation 'com.okaythis.sdk:psa:1.0.2'
+}
 ```
 
 ## Init PSA SDK
