@@ -125,9 +125,13 @@ for example:
 if (requestCode == PsaConstants.ACTIVITY_REQUEST_CODE_PSA_AUTHORIZATION) {
     if (resultCode == Activity.RESULT_OK
                 || resultCode == AuthorizationActivity.RESULT_OK_CONSUMED_PUSH) {
-        yourResultListener.onPsaAuthorizationSuccess(resultCode);
+        // Show Success message to user
     } else {
-        yourResultListener.onPsaAuthorizationFailed(intent);
+        PsaErrorData psaErrorData = PsaIntentUtils.psaErrorDataFromIntent(intent);
+        String psaErrorMessage = TextUtils.isEmpty(psaError.getMessage())
+                ? psaError.getStatus().toString()
+                : psaError.getMessage();
+        // Show psaErrorMessage to User.
     }
 }
 
