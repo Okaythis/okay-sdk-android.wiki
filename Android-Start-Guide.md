@@ -15,19 +15,42 @@ dependencies {
 
 ## Init PSA SDK
 In your **Application** class in onCreate() call:
-
+```java
+   PsaManager psaManager = PsaManager.init(this, T extends ExceptionLogger);
+   psaManager.setPssAddress(PSS_SERVER endpoint);
+```
+You can implement your **ExceptionLogger** and PSA will use it for logging exceptions.
+Example:
 ```java
 public class MyApplication extends Application {
 
     @Override
     public void onCreate() {
         super.onCreate();
-        PsaManager psaManager = PsaManager.init(this, T extends ExceptionLogger);
-        psaManager.setPssAddress(PSS_SERVER endpoint);
+        PsaManager psaManager = PsaManager.init(this, new CrashlyticsExceptionLogger());
+        psaManager.setPssAddress("http://protdemo.demohoster.com");
     }
 }
 ```
-You can implement your **ExceptionLogger** and PSA will use it for logging exceptions.
+Example of the ExceptionLogger implementation, that`s use Crashlytics.
+```java
+public class CrashlyticsExceptionLogger implements ExceptionLogger {
+
+    @Override
+    public void exception(String message, Exception exception) {
+        if (!TextUtils.isEmpty(message)) {
+            Crashlytics.log(message);
+        }
+
+        Crashlytics.logException(exception);
+    }
+
+    @Override
+    public void setUserIdentificator(String identificator) {
+        Crashlytics.setUserIdentifier(identificator);
+    }
+}
+```
 
 ## Permissions Request
 At first your should request the required permissions from the System.
