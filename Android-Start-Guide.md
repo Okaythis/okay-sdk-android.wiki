@@ -14,11 +14,18 @@ dependencies {
 ```
 
 ## Init PSA SDK
-In your Application class in onCreate() call:
+In your **Application** class in onCreate() call:
 
 ```java
-PsaManager psaManager = PsaManager.init(this, T extends ExceptionLogger);
-psaManager.setPssAddress(PSS_SERVER endpoint);
+public class MyApplication extends Application {
+
+    @Override
+    public void onCreate() {
+        super.onCreate();
+        PsaManager psaManager = PsaManager.init(this, T extends ExceptionLogger);
+        psaManager.setPssAddress(PSS_SERVER endpoint);
+    }
+}
 ```
 You can implement your **ExceptionLogger** and PSA will use it for logging exceptions.
 
