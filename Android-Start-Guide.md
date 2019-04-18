@@ -60,7 +60,7 @@ You can receive a collection of the required permissions by calling:
 PsaManager.getRequiredPermissions()
 ```
 ## Push Notification
-In your app, you should configre the receiver for the Firebase Cloud Messages.
+In your app, you should configre the receiver for the [Firebase Cloud Messages](https://firebase.google.com/docs/cloud-messaging/android/client).
 
 You should save Firebase **instanceId** for later usage - that will be your **appPNS**.
 
