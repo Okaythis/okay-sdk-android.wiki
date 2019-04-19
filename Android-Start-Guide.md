@@ -12,7 +12,7 @@ dependencies {
     implementation 'com.okaythis.sdk:psa:1.0.2'
 }
 ```
-Also add this to your app build.gradle:
+Also add this to your app module **build.gradle**:
 ```kotlin
 android {
     buildTypes {
