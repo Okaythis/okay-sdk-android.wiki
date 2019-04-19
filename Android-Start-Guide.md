@@ -12,7 +12,23 @@ dependencies {
     implementation 'com.okaythis.sdk:psa:1.0.2'
 }
 ```
-
+Also add this to your app build.gradle:
+```kotlin
+android {
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    dataBinding {
+        enabled = true
+    }
+    compileOptions {
+        sourceCompatibility = '1.8'
+        targetCompatibility = '1.8'
+    }
+}
 ## Init PSA SDK
 In your **Application** class in onCreate() call:
 ```java
