@@ -29,6 +29,8 @@ android {
         targetCompatibility = '1.8'
     }
 }
+```
+
 ## Init PSA SDK
 In your **Application** class in onCreate() call:
 ```java
