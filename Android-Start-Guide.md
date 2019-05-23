@@ -170,4 +170,4 @@ When you create **SpaAuthorizationData** you should provide:
 * Long _sessionId_ - From the push notification.
 * String _appPNS_ - Firebase instanceID
 * PageTheme _pageTheme_ - Can be used for the Authorization UI customization [Documentation](https://github.com/Okaythis/okay-sdk-android/wiki/PageTheme-(Android)) (pass null if you don't need UI customization)
-* PsaType _psaType_ - Use PsaType.OKAY
+* PsaType _psaType_ - Use **PsaType.OKAY**
