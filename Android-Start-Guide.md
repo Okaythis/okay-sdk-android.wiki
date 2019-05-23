@@ -82,7 +82,7 @@ In your app, you should configre the receiver for the [Firebase Cloud Messages](
 
 You should save Firebase **instanceId** for later usage - that will be your **appPNS**.
 
-PSS will send push notifications to your app when User authorization scenario would be launched. PSS it must be properly configured to send push notifications.
+PSS will send push notifications to your app when User authorization scenario would be launched. PSS must be properly configured to send push notifications.
 
 ## Enroll procedure
 After successfully being granted permissions, you should invoke the enroll procedure by:
