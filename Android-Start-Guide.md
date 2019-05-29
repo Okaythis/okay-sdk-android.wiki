@@ -97,6 +97,10 @@ For example:
 ```java
 if (requestCode == PsaConstants.ACTIVITY_REQUEST_CODE_PSA_ENROLL
                 && resultCode == Activity.RESULT_OK) {
+       PsaEnrollResultData responseData = PsaIntentUtils.enrollResultFromIntent(data);
+    // Now save **externalID** and **enrollmentID** for future usage
+       yourPreferencesStorage.putEnrollmentId(data.getEnrollmentId());
+       yourPreferencesStorage.putExternalId(data.getExternalId());
     // you can navigate user to your app
 } else {
     // show error and/or try enroll again
