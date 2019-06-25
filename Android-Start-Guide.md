@@ -1,3 +1,5 @@
+[Demo app](https://github.com/Okaythis/okay-android-sdk-usage-example)
+
 ## Connect SDK to Your Project
 
 
@@ -9,7 +11,7 @@ repositories {
     }
 }
 dependencies {
-    implementation 'com.okaythis.sdk:psa:1.0.2'
+    implementation 'com.okaythis.sdk:psa:1.0.7'
 }
 ```
 Also add this to your app module **build.gradle**:
