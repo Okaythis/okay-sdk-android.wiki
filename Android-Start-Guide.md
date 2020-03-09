@@ -11,7 +11,7 @@ repositories {
     }
 }
 dependencies {
-    implementation 'com.okaythis.sdk:psa:1.1.0'
+    implementation 'com.okaythis.sdk:psa:1.2.0'
 }
 ```
 Also add this to your app module **build.gradle**:
